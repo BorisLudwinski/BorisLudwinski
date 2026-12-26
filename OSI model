@@ -1,0 +1,23 @@
+OSI Model has 7 layers and mainly used to describe and troubleshoot networks.
+TCP/IP has 4 layers and reflects what actualy runs the internet.
+
+| OSI (7)         | What it does                              | Protocol examples          | Devices                                           | PDU                            | TCP/IP (4)     |
+| --------------- | ----------------------------------------- | -------------------------- | ------------------------------------------------- | ------------------------------ | -------------- |
+| 7. Application  | services for programs                     | HTTP, DNS, SMTP, SSH       | none (security example: WAF)                      | data                           | Application    |
+| 6. Presentation | encoding, encryption, compression         | UTF-8, JPEG, TLS           | none                                              | data                           | Application    |
+| 5. Session      | session management                        | NetBIOS, RPC elements      | none                                              | data                           | Application    |
+| 4. Transport    | ports, delivery to the right program      | TCP, UDP                   | none (security example: firewall filtering ports) | segment (TCP) / datagram (UDP) | Transport      |
+| 3. Network      | IP addresses, routing                     | IPv4, IPv6, ICMP           | router, Layer 3 switch                            | packet                         | Internet       |
+| 2. Data link    | frames, MAC addresses within one network  | Ethernet, Wi-Fi            | switch, bridge, network card (NIC)                | frame                          | Network access |
+| 1. Physical     | bits as electricity, light or radio waves | twisted pair, fiber, RJ-45 | hub, repeater, cable, fiber                       | bit                            | Network access |
+
+Key differences:
+
+- TCP/IP merges the Application, Presentatnion and Session layer into one Application layer.
+- TCP/IP merges the Physical and Data Link layer into one.
+- OSI is a refference model. TCP/IP is a practical model the internet runs on.
+
+DEVICE RULES:
+
+- device belongs to the highest layer it handles.
+- a router reads IP addresses so it sits on L3. It ports also work on L2 and L1.
