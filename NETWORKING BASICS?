@@ -19,5 +19,8 @@ Key differences:
 
 DEVICE RULES:
 
-- device belongs to the highest layer it handles.
-- a router reads IP addresses so it sits on L3. It ports also work on L2 and L1.
+- A device belongs to the highest layer it handles.
+- A router reads IP addresses so it sits on L3. It ports also work on L2 and L1.
+- A regular switch forwards frames by MAC address so it sits on L2.
+- A managed switch with routing is a L3 switch.
+- Hubs and repeaters only repeat the signal, so they sit on L1.
